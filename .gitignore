@@ -1,0 +1,7 @@
+LTakip.exe
+LTakip-debug.exe
+*.exe~
+data.json
+config.json
+ltakip.log
+rsrc.syso
